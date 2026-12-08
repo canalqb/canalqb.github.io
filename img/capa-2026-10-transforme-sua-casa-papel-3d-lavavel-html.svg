@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900' viewBox='0 0 900 900'>
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0d87d9'/><stop offset='1' stop-color='#0b5f9e'/></linearGradient></defs>
+<rect width='900' height='900' fill='url(#g)'/>
+<circle cx='760' cy='140' r='160' fill='rgba(255,255,255,0.08)'/>
+<circle cx='120' cy='760' r='200' fill='rgba(255,255,255,0.06)'/>
+<text x='450' y='200' text-anchor='middle' font-family='Arial, sans-serif' font-size='40' font-weight='bold' fill='#ffffff' opacity='0.9'>Oferta CanalQb</text>
+<text x='450' y='380' text-anchor='middle' font-family='Arial, sans-serif' font-size='58' font-weight='bold' fill='#ffffff'>Transforme sua casa Papel</text>
+<text x='450' y='454' text-anchor='middle' font-family='Arial, sans-serif' font-size='58' font-weight='bold' fill='#ffffff'>3D Lavável por</text>
+<text x='450' y='528' text-anchor='middle' font-family='Arial, sans-serif' font-size='58' font-weight='bold' fill='#ffffff'>R$12,99</text>
+<rect x='300' y='730' rx='28' width='300' height='64' fill='#28a745'/>
+<text x='450' y='774' text-anchor='middle' font-family='Arial, sans-serif' font-size='30' font-weight='bold' fill='#ffffff'>Comente: canalqb</text>
+<text x='450' y='850' text-anchor='middle' font-family='Arial, sans-serif' font-size='26' fill='#dbeafe'>canalqb.com.br</text>
+</svg>
