@@ -3,16 +3,8 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
-<!-- Página Principal - Highest Priority -->
 <url>
   <loc>https://puzzle.canalqb.com.br/</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>1.00</priority>
-</url>
-
-<url>
-  <loc>https://puzzle.canalqb.com.br/index.html</loc>
   <lastmod>2026-03-28T12:28:00-03:00</lastmod>
   <changefreq>daily</changefreq>
   <priority>1.00</priority>
@@ -159,13 +151,6 @@
 </url>
 
 <url>
-  <loc>https://puzzle.canalqb.com.br/leitura/REGRAS-PROTECAO-SISTEMA.html</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.75</priority>
-</url>
-
-<url>
   <loc>https://puzzle.canalqb.com.br/leitura/RELATORIO-METRICAS-QUALIDADE.html</loc>
   <lastmod>2026-03-28T12:28:00-03:00</lastmod>
   <changefreq>monthly</changefreq>
@@ -174,13 +159,6 @@
 
 <url>
   <loc>https://puzzle.canalqb.com.br/leitura/README-PUZZLE-FINDER.html</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.75</priority>
-</url>
-
-<url>
-  <loc>https://puzzle.canalqb.com.br/leitura/README-SECRETS-SISTEMA.html</loc>
   <lastmod>2026-03-28T12:28:00-03:00</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.75</priority>
