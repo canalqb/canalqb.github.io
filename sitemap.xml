@@ -136,34 +136,6 @@
 </url>
 
 <!-- Documentação Técnica - Medium Priority -->
-<url>
-  <loc>https://puzzle.canalqb.com.br/leitura/GUIA-INTEGRACAO-SUPABASE.html</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-
-<url>
-  <loc>https://puzzle.canalqb.com.br/leitura/GUIA-ADSENSE-ANALYTICS-GDPR.html</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-
-<url>
-  <loc>https://puzzle.canalqb.com.br/leitura/RELATORIO-METRICAS-QUALIDADE.html</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.75</priority>
-</url>
-
-<url>
-  <loc>https://puzzle.canalqb.com.br/leitura/README-PUZZLE-FINDER.html</loc>
-  <lastmod>2026-03-28T12:28:00-03:00</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.75</priority>
-</url>
-
 <!-- Arquivos de Verificação - Essential for SEO -->
 <url>
   <loc>https://puzzle.canalqb.com.br/ads.txt</loc>
