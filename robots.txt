@@ -141,11 +141,9 @@ Disallow: /*.old$
 Disallow: /*~$
 
 # ----- Sitemaps -----
-Sitemap: https://canalqb.github.io/sitemap.xml
 Sitemap: https://puzzle.canalqb.com.br/sitemap.xml
 
 # ----- Host Information -----
-Host: https://canalqb.github.io
 
 # ----- SEO Directives -----
 # IndexNow support
